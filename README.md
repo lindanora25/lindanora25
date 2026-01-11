@@ -36,5 +36,6 @@ I build **production-minded ML systems** with measurable evaluation: **LLMs (RAG
 
 ## 📫 Connect
 
-- LinkedIn: (paste your link)
+- LinkedIn: www.linkedin.com/in/linda-lee-2b25b41b8
+
 - GitHub: https://github.com/lindanora25
